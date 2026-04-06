@@ -1,0 +1,477 @@
+{
+	"info": {
+		"_postman_id": "685d95a2-5aa2-4ac8-b53d-d8804b9410a3",
+		"name": "OrangeRoute",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "42622703"
+	},
+	"item": [
+		{
+			"name": "Rota Usuario",
+			"item": [
+				{
+					"name": "listar todos",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/usuario",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"usuario"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "listar por id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/usuario/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"usuario",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "criar usuario",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/usuario",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"usuario"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "editar usuario por id",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/usuario/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"usuario",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "editar foto",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/usuario/{{base_id}}/foto",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"usuario",
+								"{{base_id}}",
+								"foto"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deletar usuario por id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/usuario/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"usuario",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Rota TipoUsuario",
+			"item": [
+				{
+					"name": "listar todos",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/tipo-usuario",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"tipo-usuario"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "listar por id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/tipo-usuario/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"tipo-usuario",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Rota Login",
+			"item": [
+				{
+					"name": "login usuario",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/auth/login",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Rota TrilhaCarreira",
+			"item": [
+				{
+					"name": "listar todas as trilhas",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/trilhas",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"trilhas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "listar por id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/trilhas/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"trilhas",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Rota TagCarreira",
+			"item": [
+				{
+					"name": "listar todas as tags",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/tags",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"tags"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "listar tag por id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/tags/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"tags",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "listar por tags e trilha",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/tags/trilha/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"tags",
+								"trilha",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Rota Link",
+			"item": [
+				{
+					"name": "listar todos links",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/links",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"links"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "listar link por id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/links/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"links",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "listar link com trilha",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/links/trilha/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"links",
+								"trilha",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Rota Comentario",
+			"item": [
+				{
+					"name": "listar todos comentarios",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/comentarios",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"comentarios"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "listar comentario com trilha",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/comentarios/trilha/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"comentarios",
+								"trilha",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "criar comentarios",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/comentarios",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"comentarios"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Rota Favorito",
+			"item": [
+				{
+					"name": "listar favoritos",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/favoritos",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"favoritos"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "listar comentarios por id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/favoritos/usuario/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"favoritos",
+								"usuario",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "criar comentario",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/favoritos",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"favoritos"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deletar comentario por id usuario",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/favoritos/{{base_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"favoritos",
+								"{{base_id}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
